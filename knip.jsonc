@@ -9,6 +9,12 @@
   ],
   "project": [".pokayoke/**/*.ts", "apps/docs/**/*.ts", "apps/docs/**/*.tsx", "packages/**/*.ts"],
   "ignoreFiles": ["apps/docs/**/*.test.ts", "packages/**/*.test.ts"],
+  "workspaces": {
+    "apps/docs": {
+      "entry": ["pages/**/*.tsx", "vite.config.ts"],
+      "vite": false
+    }
+  },
   "treatConfigHintsAsErrors": true,
   "treatTagHintsAsErrors": true
 }

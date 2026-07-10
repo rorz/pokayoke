@@ -55,6 +55,13 @@ publish with the `next` dist-tag; normal releases publish with `latest`.
 You can also run the workflow manually from `main`. Use dry run first when you
 want the full CI path without publishing.
 
+## Verification Gate
+
+`bun run check` runs typechecking, Biome, Knip, tests, and the dogfood policy
+check. Knip treats `apps/docs/vite.config.ts` as a static entry and disables its
+Vite plugin for that workspace. Loading the config inside Knip would make vinext
+resolve Vite from the monorepo root instead of the docs workspace.
+
 ## Package Contents
 
 Packages publish TypeScript source for Bun rather than bundled JavaScript. Keep

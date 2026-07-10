@@ -40,7 +40,7 @@ export async function runCheck(options: CheckOptions = {}): Promise<CheckResult>
     ...(config.ignores ?? []),
   ]);
   const fileCache = new Map<string, Promise<string>>();
-  const astCache = new Map<string, Promise<import("typescript").SourceFile>>();
+  const astCache = new Map<string, Promise<import("typescript6").SourceFile>>();
   const readFile = (file: string): Promise<string> => {
     const cached = fileCache.get(file);
 

@@ -134,11 +134,11 @@ surface.
 
 ## AST Checks
 
-Use `context.parseTypescript(file)` when string matching would be brittle. The
-parser result is cached per file during a check run. Use AST checks for
-TypeScript-specific policy such as function declaration style, optional
-environment values, swallowed errors, forbidden imports, or architectural
-boundaries.
+Use `context.parseTypescript(file)` when string matching would be brittle. The parser result is cached per file.
+Pokayoke loads TypeScript 6's compatibility API for AST parsing, letting projects use native
+TypeScript 7 while a stable in-process parser is installed side by side. Use AST checks for
+TypeScript-specific policy such as function style, optional environment values, swallowed errors,
+forbidden imports, or architectural boundaries.
 
 ## Generated Drift
 

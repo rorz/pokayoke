@@ -1,6 +1,6 @@
 {
   "name": "pokayoke",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "description": "repo-policy tooling for convention checks that humans and agents can both run",
   "license": "MIT",
   "type": "module",
@@ -10,7 +10,7 @@
     "pokayoke": "src/cli.ts"
   },
   "dependencies": {
-    "typescript": "^5.9.3"
+    "typescript6": "npm:typescript@^6.0.2"
   },
   "engines": {
     "bun": ">=1.3.0"
